@@ -249,5 +249,7 @@ Staff: visit reports and route updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
